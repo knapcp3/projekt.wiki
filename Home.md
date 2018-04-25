@@ -1,4 +1,7 @@
-**Use case!**
+
+# **1.
+***
+Use case:**
 
 UC1:
 Użytkownik chcę zmienić temperaturę. Główny scenariusz sukcesu:
