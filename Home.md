@@ -1,6 +1,6 @@
 
 # **1.Use case**
-* # Podstawowe
+* # Podstawowe (Użytkownik jako administrator)
 UC1: Użytkownik chcę zmienić temperaturę. Główny scenariusz sukcesu:
 1. Użytkownik wchodzi na główny panel „menu”, gdzie jest lista wszystkich pokojów 
 2. Użytkownik wybiera numer pokoju 
@@ -21,12 +21,15 @@ UC3: Użytkownik chcę zobaczyć stan CO2. Główny scenariusz sukcesu:
 2. Użytkownik wybiera numer pokoju 
 3. Włącza się panel z opisem pokoju, gdzie są informacje o podtrzymywanej temperaturze, stan drzwi CO2 oraz stan światła 
 
-* # Drzwi 
+## Podstawowe (Użytkownik jako pracownik)
+
+* # Drzwi (Użytkownik jako administrator)
 UC4: Użytkownik chcę zobaczyć stan drzwi. Główny scenariusz sukcesu:
 1. Użytkownik wchodzi na główny panel „menu”, gdzie jest lista wszystkich pokojów 
 2. Użytkownik wybiera numer pokoju 
 3. Włącza się panel z opisem pokoju, gdzie są informacje o podtrzymywanej temperaturze, stan drzwi CO2 oraz stan światła
 
+## Drzwi (Użytkownik jako pracownik)
 UC5: Użytkownik chcę wejść do pokoju. Główny scenariusz sukcesu:
 1. Użytkownik wkłada swoją kartę ID do czytnika
 2. Czytnik skanuje kartę i sprawdza numer w bazie
