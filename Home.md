@@ -41,4 +41,20 @@ UC2_D: Użytkownik chcę wejść do pokoju. Główny scenariusz sukcesu:
 4. Otwierają się drzwi i stan drzwi w tym pokoju zmienia się na "true"
 
 * # Alarm
-UC1_A: 
+UC1_A: Włączanie alarmu przeciwpożarowego:
+1. Czujniki podają sygnał do systemu
+2. System włącza alarmowy sygnał w budynku
+3. Na ekranach pojawiają się napisy alarm pożarowy
+4. Wszystkie drzwi są automatycznie otwierane
+5. Automatyczne informowanie służby przeciwpożarowej
+
+UC2_A: Włączanie alarmu przeciwwłamaniowego:
+1. Czujniki podają sygnał do systemu
+2. System włącza alarmowy sygnał w budynku
+3. Drzwi w danym pokoju automatycznie otwierane
+4. Automatyczne informowanie policji
+
+UC1_A: Włączanie alarmu w przypadku nieprawidłowej ilości CO2:
+1. Czujniki podają sygnał do systemu
+2. System włącza alarmowy sygnał w budynku
+3. Na ekranach w danym pokoju pojawiają się napisy alarm CO2
