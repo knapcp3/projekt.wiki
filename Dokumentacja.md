@@ -7,6 +7,8 @@
 * Kontrola każdego pokoju w budynku
 * Kontrola drzwi w budynku
 * Alarm w przypadku pożarów 
+* Kontrola parkingu
+* Automatyczne informowanie służb
 
 # Logowanie
 * Na każdym komputerze jest zainstalowana wersja zgodnie z możliwościami pracownika
