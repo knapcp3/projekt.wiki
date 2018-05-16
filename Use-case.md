@@ -8,6 +8,11 @@ UC1_P: Użytkownik chcę zmienić temperaturę. Główny scenariusz sukcesu:
 5. Temperatura zwiększa się 
 6. Użytkownik wraca na główny panel klikając przycisk „menu” 
 
+Alternatywny scenariusz:
+4a. Użytkownik wpisuje temperature większą od 30 lub mniejszą od 16
+5a. Na ekranie pojawią się okienko z napisem błąd
+6a. Automatyczny powrót do okienka z pokojem
+
 UC2_P: Użytkownik chcę zmienić stan światła. Główny scenariusz sukcesu:
 1. Użytkownik wchodzi na główny panel „menu”, gdzie jest lista wszystkich pokojów 
 2. Użytkownik wybiera numer pokoju 
