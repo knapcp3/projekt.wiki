@@ -1,6 +1,6 @@
 
 * # Podstawowe (Użytkownik jako administrator)
-UC1_P: Użytkownik chcę zmienić temperaturę. Główny scenariusz sukcesu:
+UC1_P: Użytkownik chce zmienić temperaturę. Główny scenariusz sukcesu:
 1. Użytkownik wchodzi na główny panel „menu”, gdzie jest lista wszystkich pokojów 
 2. Użytkownik wybiera numer pokoju 
 3. Włącza się panel z opisem pokoju, gdzie są informacje o podtrzymywanej temperaturze, CO2, stan drzwi oraz stan światła
@@ -62,3 +62,36 @@ UC1_A: Włączanie alarmu w przypadku nieprawidłowej ilości CO2:
 1. Czujniki podają sygnał do systemu
 2. System włącza alarmowy sygnał w budynku
 3. Na ekranach w danym pokoju pojawiają się napisy alarm CO2
+
+* # System Audio (Użytkownik jako administrator lub pracownik)
+UC1_AS: Użytkownik chce nadać komunikat głosowy dla wybranych pomieszczeń
+1. Użytkownik wchodzi na główny panel "menu", gdzie jest lista wszystkich pokoi, ikona glosnika i ikona kamery.
+2. Klika w ikonę głośnika.
+3. Wyświetla się plan budynku oraz napisy "OK" i "POWRÓT".
+4. Użytkownik zaznacza pomieszczenia, do których chce nadać komunikat.
+5. Naciska przycisk "OK".
+6. Wyświetlają się napisy "START" i "KONIEC".
+7. Użytkownik naciska "START" i nadaje komunikat głosowy.
+
+
+* # Monitoring (Użytkownik jako administrator lub pracownik)
+UC1_M: Użytkownik chce zobaczyć aktualny obraz z kamer
+1. Użytkownik wchodzi na główny panel "menu", gdzie jest lista wszystkich pokoi, ikona glosnika i ikona kamery.
+2. Klika w ikonę kamery.
+3. Wyświetla się plan budynku oraz napisy "OK", "POWRÓT".
+4. Użytkownik zaznacza pomieszczenia, z których chce mieć obraz.
+5. Naciska "OK".
+6. Wyświetla się obraz z wybranych kamer oraz napis "HISTORIA".
+
+
+UC2_M: Użytkownik chce zobaczyć historię monitoringu 
+1. Użytkownik wchodzi na główny panel "menu", gdzie jest lista wszystkich pokoi, ikona glosnika i ikona kamery.
+2. Klika w ikonę kamery.
+3. Wyświetla się plan budynku oraz napisy "OK", "POWRÓT".
+4. Użytkownik zaznacza pomieszczenia, z których chce zobaczyć historię.
+5. Naciska "OK".
+6. Wyświetla się aktualny obraz z wybranych kamer oraz napis "HISTORIA".
+7. Użytkownik klika napis "HISTORIA".
+8. Wyświetla się formularz z datą oraz napisy "OK" i "POWRÓT".
+9. Użytkownik wypełnia formularz i klika "OK".
+10. Wyświetla się obraz z kamer z wybranego okresu oraz przyciski zatrzymywania i przewijania wideo.
