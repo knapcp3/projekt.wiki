@@ -58,7 +58,7 @@ UC2_A: Włączanie alarmu przeciwwłamaniowego:
 3. Drzwi w danym pokoju automatycznie otwierane
 4. Automatyczne informowanie policji
 
-UC1_A: Włączanie alarmu w przypadku nieprawidłowej ilości CO2:
+UC3_A: Włączanie alarmu w przypadku nieprawidłowej ilości CO2:
 1. Czujniki podają sygnał do systemu
 2. System włącza alarmowy sygnał w budynku
 3. Na ekranach w danym pokoju pojawiają się napisy alarm CO2
