@@ -63,7 +63,7 @@ UC3_A: Włączanie alarmu w przypadku nieprawidłowej ilości CO2:
 2. System włącza alarmowy sygnał w budynku
 3. Na ekranach w danym pokoju pojawiają się napisy alarm CO2
 
-* # System Audio (Użytkownik jako administrator lub pracownik)
+* # System Audio (Użytkownik jako administrator)
 UC1_AS: Użytkownik chce nadać komunikat głosowy dla wybranych pomieszczeń
 1. Użytkownik wchodzi na główny panel "menu", gdzie jest lista wszystkich pokoi, ikona glosnika i ikona kamery.
 2. Klika w ikonę głośnika.
@@ -74,7 +74,7 @@ UC1_AS: Użytkownik chce nadać komunikat głosowy dla wybranych pomieszczeń
 7. Użytkownik naciska "START" i nadaje komunikat głosowy.
 
 
-* # Monitoring (Użytkownik jako administrator lub pracownik)
+* # Monitoring (Użytkownik jako administrator)
 UC1_M: Użytkownik chce zobaczyć aktualny obraz z kamer
 1. Użytkownik wchodzi na główny panel "menu", gdzie jest lista wszystkich pokoi, ikona glosnika i ikona kamery.
 2. Klika w ikonę kamery.
