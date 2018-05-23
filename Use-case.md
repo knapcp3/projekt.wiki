@@ -55,7 +55,7 @@ UC1_A: Włączanie alarmu przeciwpożarowego:
 UC2_A: Włączanie alarmu przeciwwłamaniowego:
 1. Czujniki podają sygnał do systemu
 2. System włącza alarmowy sygnał w budynku
-3. Drzwi w danym pokoju automatycznie otwierane
+3. Drzwi w danym pokoju automatycznie zamykają się
 4. Automatyczne informowanie policji
 
 UC3_A: Włączanie alarmu w przypadku nieprawidłowej ilości CO2:
