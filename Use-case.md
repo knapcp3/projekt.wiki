@@ -4,14 +4,18 @@ UC1_P: Użytkownik chce zmienić temperaturę. Główny scenariusz sukcesu:
 1. Użytkownik wchodzi na główny panel „menu”, gdzie jest lista wszystkich pokojów 
 2. Użytkownik wybiera numer pokoju 
 3. Włącza się panel z opisem pokoju, gdzie są informacje o podtrzymywanej temperaturze, CO2, stan drzwi oraz stan światła
-4. Użytkownik wpisuje pożądaną temperaturę w wyznaczone miejsce i klika na przycisk „zmiana” 
-5. Temperatura zwiększa się 
+4. Użytkownik klika na "+"/"-" 
+5. Temperatura zwiększa się /zmniejsza się
 6. Użytkownik wraca na główny panel klikając przycisk „menu” 
 
 Alternatywny scenariusz:
-* 4a. Użytkownik wpisuje temperature większą od 30 lub mniejszą od 16
+* 4a. Użytkownik probuje zwiększyć temperature powyżej ustalonego progu
 * 5a. Na ekranie pojawią się okienko z napisem błąd
 * 6a. Automatyczny powrót do okienka z pokojem
+
+* 4b. Użytkownik probuje zmniejszyć temperature powyżej ustalonego progu
+* 5b. Na ekranie pojawią się okienko z napisem błąd
+* 6b. Automatyczny powrót do okienka z pokojem
 
 UC2_P: Użytkownik chcę zmienić stan światła. Główny scenariusz sukcesu:
 1. Użytkownik wchodzi na główny panel „menu”, gdzie jest lista wszystkich pokojów 
