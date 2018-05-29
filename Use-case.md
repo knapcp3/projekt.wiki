@@ -4,7 +4,7 @@ UC1_P: Użytkownik chce zmienić temperaturę. Główny scenariusz sukcesu:
 1. Użytkownik wchodzi na główny panel „menu”, gdzie jest lista wszystkich pokojów 
 2. Użytkownik wybiera numer pokoju 
 3. Włącza się panel z opisem pokoju, gdzie są informacje o podtrzymywanej temperaturze, CO2, stan drzwi oraz stan światła
-4. Użytkownik klika na "+"/"-" 
+4. Użytkownik klika na "+"/ "-" 
 5. Temperatura zwiększa się /zmniejsza się
 6. Użytkownik wraca na główny panel klikając przycisk „menu” 
 
