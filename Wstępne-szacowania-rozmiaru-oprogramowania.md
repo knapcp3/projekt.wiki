@@ -50,7 +50,7 @@ Współczynniki wpływu:
 *  **FP** = UT * CM=128*1.02=130.56
 *  **LOC** =FP*53=6919.68
 
-Liczba stron dokumentacji = 130.56^1.15=270
-Liczby przypadków testowych = 130.56^1.12=345
-Czasochłonność pracy = 7
-Liczba osób = 1
+* Liczba stron dokumentacji = 130.56^1.15=270
+* Liczby przypadków testowych = 130.56^1.12=345
+* Czasochłonność pracy = 7
+* Liczba osób = 1
