@@ -56,9 +56,9 @@ UC2_D: Użytkownik chcę wejść do pokoju. Główny scenariusz sukcesu:
 4. Podane ID znika z bazy/dodaje się do bazy
 
 Alternatywny scenariusz 1:
-3a. Numer ID nieprawidłowy
-4a. Na akranie pojawią się napis "ID nie istnieje"
-5a. Powrót do menu
+* 3a. Numer ID nieprawidłowy
+* 4a. Na akranie pojawią się napis "ID nie istnieje"
+* 5a. Powrót do menu
 
 * # Alarm
 UC1_A: Włączanie alarmu przeciwpożarowego:
