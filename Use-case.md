@@ -8,11 +8,12 @@ UC1_P: Użytkownik chce zmienić temperaturę. Główny scenariusz sukcesu:
 5. Temperatura zwiększa się /zmniejsza się
 6. Użytkownik wraca na główny panel klikając przycisk „menu” 
 
-Alternatywny scenariusz:
+Alternatywny scenariusz 1:
 * 4a. Użytkownik probuje zwiększyć temperature powyżej ustalonego progu
 * 5a. Na ekranie pojawią się okienko z napisem błąd
 * 6a. Automatyczny powrót do okienka z pokojem
 
+Alternatywny scenariusz 2:
 * 4b. Użytkownik probuje zmniejszyć temperature powyżej ustalonego progu
 * 5b. Na ekranie pojawią się okienko z napisem błąd
 * 6b. Automatyczny powrót do okienka z pokojem
