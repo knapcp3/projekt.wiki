@@ -50,8 +50,15 @@ UC2_D: Użytkownik chcę wejść do pokoju. Główny scenariusz sukcesu:
 4. Otwierają się drzwi i stan drzwi w tym pokoju zmienia się na "true"
 
 * # Zarządzanie pracownikami (Użytkownik jako administrator)
-1. Użytkownik 
+1. Użytkownik wchodzi na główny panel „menu”
+2. Klika na przycisk "zarządzanie"
+3. Wpisuje numer ID i klika dodać/usunąć 
+4. Podane ID znika z bazy/dodaje się do bazy
 
+Alternatywny scenariusz 1:
+3a. Numer ID nieprawidłowy
+4a. Na akranie pojawią się napis "ID nie istnieje"
+5a. Powrót do menu
 
 * # Alarm
 UC1_A: Włączanie alarmu przeciwpożarowego:
