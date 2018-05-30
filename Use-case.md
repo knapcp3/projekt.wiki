@@ -49,6 +49,10 @@ UC2_D: Użytkownik chcę wejść do pokoju. Główny scenariusz sukcesu:
 3. Numer jest zgodny
 4. Otwierają się drzwi i stan drzwi w tym pokoju zmienia się na "true"
 
+* # Zarządzanie pracownikami (Użytkownik jako administrator)
+1. Użytkownik 
+
+
 * # Alarm
 UC1_A: Włączanie alarmu przeciwpożarowego:
 1. Czujniki podają sygnał do systemu
