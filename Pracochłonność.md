@@ -37,6 +37,7 @@ UAW=2*1+0*2+1*3=5
 * Złożony: 0
 UUCW=10*5+2*10+0*15=70
 
+### Wyniki
 * UUCP=UAW+UUCW=5+70=75
 * UCP=UUCP*TCF*ECF=75*0.905*0.845=57.35
 * PF=20
