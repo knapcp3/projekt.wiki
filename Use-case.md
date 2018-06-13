@@ -111,3 +111,12 @@ UC2_M: Użytkownik chce zobaczyć historię monitoringu
 8. Wyświetla się formularz z datą oraz napisy "OK" i "POWRÓT".
 9. Użytkownik wypełnia formularz i klika "OK".
 10. Wyświetla się obraz z kamer z wybranego okresu oraz przyciski zatrzymywania i przewijania wideo.
+
+* # System przeciwpożarowy (Użytkownik jako administrator)
+UC1_PZ: Alar pożarowy
+1. Czujniki informują system o przewyższeniu temperatury i dymu 
+2. System zgłasza to do administratora
+3. Administrator zatwierdza alarm
+4. Głośniki informują cały budynek
+5. Automatycznie otwierają się wszystkie drzwi
+6. System informuje służby przeciwpożarowe
